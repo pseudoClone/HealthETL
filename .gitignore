@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+envSpark/
+fullData/
+HCAHPSPatientSurvey/
+HospitalPatientRecords/
+parquetFiles/
+PatientEncounters/
+PatientEncountersPayers/
